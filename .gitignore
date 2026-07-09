@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+
+# Test images / scratch files
+test.jpg
+test.png
